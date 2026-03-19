@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/demo/">
+    <Project Path="demo/Marked.Demo.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Marked.Net.csproj" />
+  </Folder>
+</Solution>
